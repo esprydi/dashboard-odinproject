@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@mdi/font@7.4.47/css/materialdesignicons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="content" id="sidebar">
+            <h2><a href="#"><i class="mdi mdi-view-dashboard"></i><span>Dashboard</span></a></h2>
+            <ul>
+                <li><a href="#"><i class="mdi mdi-home"></i><span>Home</span></a></li>
+                <li><a href="#"><i class="mdi mdi-account"></i><span>Profile</span></a></li>
+                <li><a href="#"><i class="mdi mdi-message"></i><span>Messages</span></a></li>
+                <li><a href="#"><i class="mdi mdi-history"></i><span>History</span></a></li>
+                <li><a href="#"><i class="mdi mdi-file"></i><span>Task</span></a></li>
+                <li><a href="#"><i class="mdi mdi-account-group"></i><span>Communities</span></a></li>
+                <li><a href="#"><i class="mdi mdi-cog"></i><span>Settings</span></a></li>
+                <li><a href="#"><i class="mdi mdi-help-circle"></i><span>Support</span></a></li>
+                <li><a href="#"><i class="mdi mdi-shield"></i><span>Privacy</span></a></li>
+            </ul>
+        </div>
+        <div class="content" id="header-content">
+            <div class="header-top">
+                <label class="search" for="dashboard-search">
+                    <i class="mdi mdi-magnify"></i>
+                    <input id="dashboard-search" type="search" placeholder="Search...">
+                </label>
+                <div class="header-profile">
+                    <i class="mdi mdi-bell"></i>
+                    <img class="avatar" src="https://i.pravatar.cc/80?img=12" alt="Morgan Oakley avatar">
+                    <h3>Morgan Oakley</h3>
+                </div>
+            </div>
+            <div class="header-bottom">
+                <img class="avatar avatar-large" src="https://i.pravatar.cc/120?img=12" alt="Morgan Oakley avatar">
+                <p class="header-greeting">
+                    <span>Hi there,</span>
+                    <span>Morgan Oakley (@morgan)</span>
+                </p>
+                <div class="header-actions">
+                    <button type="button">New</button>
+                    <button type="button">Upload</button>
+                    <button type="button">Share</button>
+                </div>
+            </div>
+        </div>
+        <div class="content" id="main-content">
+            <p>Your Project</p>
+            <div class="grid-container" id="project">
+                <div class="grid-item">
+                    <h3 class="card-title">Project Alpha</h3>
+                    <p class="card-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero.</p>
+                    <div class="card-actions">
+                        <button title="Star"><i class="mdi mdi-star-plus"></i></button>
+                        <button title="Watch"><i class="mdi mdi-eye-plus"></i></button>
+                        <button title="Fork"><i class="mdi mdi-source-fork"></i></button>
+                    </div>
+                </div>
+                <div class="grid-item">
+                    <h3 class="card-title">Project Beta</h3>
+                    <p class="card-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor.</p>
+                    <div class="card-actions">
+                        <button title="Star"><i class="mdi mdi-star-plus"></i></button>
+                        <button title="Watch"><i class="mdi mdi-eye-plus"></i></button>
+                        <button title="Fork"><i class="mdi mdi-source-fork"></i></button>
+                    </div>
+                </div>
+                <div class="grid-item">
+                    <h3 class="card-title">Project Gamma</h3>
+                    <p class="card-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam.</p>
+                    <div class="card-actions">
+                        <button title="Star"><i class="mdi mdi-star-plus"></i></button>
+                        <button title="Watch"><i class="mdi mdi-eye-plus"></i></button>
+                        <button title="Fork"><i class="mdi mdi-source-fork"></i></button>
+                    </div>
+                </div>
+                <div class="grid-item">
+                    <h3 class="card-title">Project Delta</h3>
+                    <p class="card-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quis nostrud exercitation ullamco.</p>
+                    <div class="card-actions">
+                        <button title="Star"><i class="mdi mdi-star-plus"></i></button>
+                        <button title="Watch"><i class="mdi mdi-eye-plus"></i></button>
+                        <button title="Fork"><i class="mdi mdi-source-fork"></i></button>
+                    </div>
+                </div>
+                <div class="grid-item">
+                    <h3 class="card-title">Project Epsilon</h3>
+                    <p class="card-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit.</p>
+                    <div class="card-actions">
+                        <button title="Star"><i class="mdi mdi-star-plus"></i></button>
+                        <button title="Watch"><i class="mdi mdi-eye-plus"></i></button>
+                        <button title="Fork"><i class="mdi mdi-source-fork"></i></button>
+                    </div>
+                </div>
+                <div class="grid-item">
+                    <h3 class="card-title">Project Zeta</h3>
+                    <p class="card-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Excepteur sint occaecat cupidatat non proident.</p>
+                    <div class="card-actions">
+                        <button title="Star"><i class="mdi mdi-star-plus"></i></button>
+                        <button title="Watch"><i class="mdi mdi-eye-plus"></i></button>
+                        <button title="Fork"><i class="mdi mdi-source-fork"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="information" id="information">
+            <p>Announcements</p>
+            <div class="announcements">
+                <div class="announce-item">
+                    <h4 class="announce-title">Server Maintenance</h4>
+                    <p class="announce-desc">Scheduled maintenance on Sunday at 02:00 AM UTC. Services may be briefly unavailable.</p>
+                    <time class="announce-time">May 2, 2026</time>
+                </div>
+                <div class="announce-item">
+                    <h4 class="announce-title">New Feature: Dark Mode</h4>
+                    <p class="announce-desc">Dark mode is now available in settings. Try it out for a reduced-eye-strain layout.</p>
+                    <time class="announce-time">Apr 28, 2026</time>
+                </div>
+                <div class="announce-item">
+                    <h4 class="announce-title">Beta Program</h4>
+                    <p class="announce-desc">Join our beta program to test upcoming features and give feedback to the team.</p>
+                    <time class="announce-time">Apr 20, 2026</time>
+                </div>
+            </div>
+        </div>
+        <div class="trending" id="trending">
+            <p>Trending</p>
+            <div class="trend-list" id="trend">
+                <div class="trend-item">
+                    <img class="trend-avatar" src="https://i.pravatar.cc/48?img=32" alt="avatar">
+                    <div class="trend-body">
+                        <div class="trend-username">@alice</div>
+                        <div class="trend-desc">Shared a new project on reusable components.</div>
+                    </div>
+                </div>
+                <div class="trend-item">
+                    <img class="trend-avatar" src="https://i.pravatar.cc/48?img=45" alt="avatar">
+                    <div class="trend-body">
+                        <div class="trend-username">@ben</div>
+                        <div class="trend-desc">Opened an issue about accessibility improvements.</div>
+                    </div>
+                </div>
+                <div class="trend-item">
+                    <img class="trend-avatar" src="https://i.pravatar.cc/48?img=14" alt="avatar">
+                    <div class="trend-body">
+                        <div class="trend-username">@carol</div>
+                        <div class="trend-desc">Merged PR for performance optimizations.</div>
+                    </div>
+                </div>
+                <div class="trend-item">
+                    <img class="trend-avatar" src="https://i.pravatar.cc/48?img=7" alt="avatar">
+                    <div class="trend-body">
+                        <div class="trend-username">@dan</div>
+                        <div class="trend-desc">Commented on the roadmap for Q3.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
